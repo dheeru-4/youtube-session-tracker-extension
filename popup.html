@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Session Tracker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>YouTube Session</h1>
+      <p class="label">Watched this session</p>
+
+      <section class="stats">
+        <div class="card">
+          <span class="value" id="totalCount">0</span>
+          <span class="name">Total</span>
+        </div>
+        <div class="card">
+          <span class="value" id="videoCount">0</span>
+          <span class="name">Videos</span>
+        </div>
+        <div class="card">
+          <span class="value" id="shortCount">0</span>
+          <span class="name">Shorts</span>
+        </div>
+      </section>
+
+      <p class="session" id="sessionStartedAt">Session started: -</p>
+      <p class="session" id="sessionElapsed">Elapsed: 00:00:00</p>
+      <p class="session">Persistent widget appears on YouTube pages.</p>
+      <button id="resetBtn" type="button">Reset Session Count</button>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
